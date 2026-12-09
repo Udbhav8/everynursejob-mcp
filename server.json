@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Udbhav8/everynursejob",
+  "title": "EveryNurseJob",
+  "description": "Search 360K+ open US nursing and healthcare jobs read from employers' own careers sites.",
+  "version": "1.0.0",
+  "websiteUrl": "https://everynursejob.com/api-docs/",
+  "repository": {
+    "url": "https://github.com/Udbhav8/everynursejob-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://everynursejob.com/mark.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://everynursejob.com/mcp"
+    }
+  ]
+}
