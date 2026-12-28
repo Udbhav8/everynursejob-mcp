@@ -1,5 +1,7 @@
 # EveryNurseJob MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-udbhav8-everynursejob-mcp-8e166b33/badge.svg)](https://www.tensorblock.co/mcp/servers/github-udbhav8-everynursejob-mcp-8e166b33)
+
 Search 360,000+ open US nursing and healthcare jobs from any MCP client. EveryNurseJob reads every job from the employer's own careers site: hospitals, nursing homes and dialysis centers. It does not list staffing-agency reposts.
 
 - **MCP endpoint:** `https://everynursejob.com/mcp` (Streamable HTTP, stateless, JSON-RPC 2.0)
