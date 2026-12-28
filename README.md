@@ -12,13 +12,14 @@ This repository holds the registry metadata and client setup for the hosted serv
 
 ## Tools
 
-All tools are read-only (`readOnlyHint: true`, `idempotentHint: true`).
+All four tools are read-only (`readOnlyHint: true`, `idempotentHint: true`).
 
 | Tool | What it does | Key inputs |
 | --- | --- | --- |
-| `search_jobs` | Search open jobs. Returns jobs, applied filters, ignored parameters, facet counts and `next_cursor`. | `q`, `state`, `city`, `near` + `radius`, `profession` (`RN`, `LPN_LVN`, `CNA`, `NP`, `CRNA`, …), `specialty` (`icu`, `ed`, `l_and_d`, `nicu`, `or`, …), `job_type` (`staff`, `prn`, `travel`, `contract`, `internship_residency`), `shift`, `shift_hours`, `schedule`, `licence`, `certification`, `experience`, `new_grad`, `pay_min`, `sign_on`, `posted_within`, `sort`, `limit`, `cursor` |
+| `search_jobs` | Search open jobs. Returns jobs, applied filters, ignored parameters, facet counts and `next_cursor`. | `text`, `q`, `state`, `city`, `near` + `radius`, `profession` (`RN`, `LPN_LVN`, `CNA`, `NP`, `CRNA`, …), `specialty` (`icu`, `ed`, `l_and_d`, `nicu`, `or`, …), `job_type` (`staff`, `prn`, `travel`, `contract`, `internship_residency`), `shift`, `shift_hours`, `schedule`, `licensed_in`, `licensed_compact`, `certification`, `experience`, `new_grad`, `pay_min`, `sign_on`, `posted_within`, `sort`, `limit`, `cursor` |
 | `get_filters` | List every `search_jobs` filter with its allowed values, labels, sorts, radii and `posted_within` windows. | `filter` (optional) |
 | `get_job` | Get one job by its numeric ID. | `id` (required) |
+| `show_job_cards` | Show up to 10 jobs from `search_jobs` as cards in clients that support MCP Apps (other clients receive the same job facts as JSON). | `ids` (required, 1–10 numeric job IDs) |
 
 Each job has a detail page (`page`, `https://everynursejob.com/job/<id>-<slug>/`) and an apply link (`url`, `https://everynursejob.com/go/<id>`). The apply link opens the employer's posting after a free sign-up. Jobs close often, so confirm that a job is still open before you rely on it.
 
@@ -77,7 +78,7 @@ claude mcp add --transport http everynursejob https://everynursejob.com/mcp
 
 ### Cline
 
-`cline_mcp_settings.json`:
+Open **MCP Servers → Remote Servers**, add a Streamable HTTP server with URL `https://everynursejob.com/mcp` and no authentication — or add it to `cline_mcp_settings.json`:
 
 ```json
 {
