@@ -147,6 +147,12 @@ curl -s 'https://everynursejob.com/api/jobs?limit=1'
 - Credit "EveryNurseJob (https://everynursejob.com/), read from employers' own careers sites".
 - Responses never contain employer posting URLs. Use the `url` apply link.
 
+## Support & Legal
+
+- **Privacy Policy:** https://everynursejob.com/privacy/
+- **Terms of Service:** https://everynursejob.com/terms/
+- **Support:** hello@everynursejob.com
+
 ## License
 
 The contents of this repository are MIT licensed. See [LICENSE](LICENSE). Job data belongs to EveryNurseJob and the employers. Use of the hosted API follows the terms at https://everynursejob.com/terms/.
